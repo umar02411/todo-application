@@ -19,3 +19,10 @@ body {
 .done {
     text-decoration: line-through;
 }
+
+@media (max-width: 600px) {
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+}
