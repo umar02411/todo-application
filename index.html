@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My daily tasks</title>
+</head>
+
+<body>
+    <header>
+        <h1>My Daily Tasks</h1>
+    </header>
+    <main>
+        <section>
+            <form>
+                <label for="title">Task title</label>
+                <input type="text" id="title">
+                <label for="due-date">Due date</label>
+                <input type="date" id="due-date">
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+        <section>
+            <button type="button">All</button>
+            <button type="button">Active</button>
+            <button type="button">Completed</button>
+        </section>
+        <section>
+            <ul>
+                <li>
+                    <input type="checkbox" checked>
+                    <span>Buy milk</span>
+                    <span>High</span>
+                    <span>2027-01-05</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+            </ul>
+        </section>
+    </main>
+    <footer></footer>
+
+</body>
+
+</html>
